@@ -21,10 +21,9 @@ A lightweight Python-based web security scanner for authorized security testing.
 ## Installation
 
 ```bash
-git clone https://github.com/USERNAME/PICK-POKER.git
+git clone https://github.com/kenzoalvaro020188-cloud/PICK-POCKER.git
 cd PICK-POKER
-python3 -m pip install -r requirements.txt
-python3 main.py
+python3 pick_poker.py
 ```
 
 ## Usage
